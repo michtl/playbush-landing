@@ -17,6 +17,7 @@ jobs:
           host: ${{ secrets.DEPLOY_HOST }}
           username: ${{ secrets.DEPLOY_USER }}
           key: ${{ secrets.DEPLOY_KEY }}
+          port: 22
           script: |
             cd /home/playbush/playbush.de
             git pull origin main
